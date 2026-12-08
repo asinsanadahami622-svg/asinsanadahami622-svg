@@ -6,14 +6,27 @@
 ---
 
 
-## 🚀 About Me
+<table>
+<tr>
+<td width="65%" valign="top">
+
+<h2>🚀 About Me</h2>
 
 - 🎓 IT Undergraduate specializing in Data Science
 - 📊 Interested in Data Analytics and Business Intelligence
 - 💻 Learning Python, SQL, Power BI, and Machine Learning
-- 📈 Building real-world data analytics and data engineering projects
-- 🌱 Continuously improving my technical and analytical skills
-- 🎯 Aspiring to become a professional Data Analyst / Data Scientist
+- 📈 Building real-world data projects
+- 🌱 Continuously improving my technical skills
+- 🎯 Aspiring Data Analyst / Data Scientist
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/asinsanadahami622-svg/asinsanadahami622-svg/main/680aa58dd0df8933544032ca_66cd00783b43b2e53bfc4562_60d354d11e28ba37b767f933_Data2520%281%29.gif" width="280" alt="Asinsana GIF">
+
+</td>
+</tr>
+</table>
 
 ---
 
